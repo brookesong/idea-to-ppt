@@ -57,6 +57,14 @@ sessions_spawn:
   mode: run
 ```
 
+### Stage 4: 转 PPTX（可选）
+
+方案文档转为 .pptx 文件（需要 python-pptx）：
+
+```bash
+python3 scripts/md2pptx.py {output_dir}/02-proposal.md {output_dir}/presentation.pptx
+```
+
 ## 输出目录
 
 默认：`~/idea-to-ppt/{日期}-{简短标题}/`
